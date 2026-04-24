@@ -1,0 +1,7 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/haris/Documents/vivad/ex3/ex3.srcs/sources_1/new/ex3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ex3
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/haris/Documents/vivad/ex3/ex3.srcs/sim_1/new/ex_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ex_tb
+INFO: [VRFC 10-311] analyzing module bin_ex
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/haris/Documents/vivad/ex3/ex3.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

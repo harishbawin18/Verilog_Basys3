@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue Jan  6 21:20:30 2026
+# Process ID: 29628
+# Current directory: C:/Users/haris/Documents/vivad/mux_8x1/mux_8x1.runs/synth_1
+# Command line: vivado.exe -log mux_8x1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source mux_8x1.tcl
+# Log file: C:/Users/haris/Documents/vivad/mux_8x1/mux_8x1.runs/synth_1/mux_8x1.vds
+# Journal file: C:/Users/haris/Documents/vivad/mux_8x1/mux_8x1.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source mux_8x1.tcl -notrace

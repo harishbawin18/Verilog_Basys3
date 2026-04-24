@@ -1,0 +1,7 @@
+Running: xsim.dir/tbh_fa_behav/xsimk.exe -simmode gui -wdb tbh_fa_behav.wdb -simrunnum 0 -socket 63459
+Design successfully loaded
+Design Loading Memory Usage: 9036 KB (Peak: 9036 KB)
+Design Loading CPU Usage: 30 ms
+Simulation completed
+Simulation Memory Usage: 9628 KB (Peak: 9628 KB)
+Simulation CPU Usage: 30 ms

@@ -1,0 +1,33 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 30.01.2026 09:06:34
+// Design Name: 
+// Module Name: tb1
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
+module tb1;
+reg [3:0] bcd;
+wire [3:0] ex3;
+bin_ex dut(
+ .bcd(bcd),
+ .ex3(ex3));
+ initial begin
+ bcd=4'b0000;#10;
+ bcd=4'b0100;#10;
+ bcd=4'b0001;#10;
+ $finish;
+ end
+endmodule

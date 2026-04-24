@@ -1,0 +1,6 @@
+Breakpoint File Version 1.0
+28 true C:/Users/haris/Documents/vivad/fulladder/fulladder.srcs/sources_1/new/fullad.v
+29 true C:/Users/haris/Documents/vivad/fulladder/fulladder.srcs/sources_1/new/fullad.v
+30 true C:/Users/haris/Documents/vivad/fulladder/fulladder.srcs/sources_1/new/fullad.v
+31 true C:/Users/haris/Documents/vivad/fulladder/fulladder.srcs/sources_1/new/fullad.v
+32 true C:/Users/haris/Documents/vivad/fulladder/fulladder.srcs/sources_1/new/fullad.v

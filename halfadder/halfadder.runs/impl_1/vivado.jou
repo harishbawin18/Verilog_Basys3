@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue Jan  6 20:33:35 2026
+# Process ID: 14500
+# Current directory: C:/Users/haris/Documents/vivad/halfadder/halfadder.runs/impl_1
+# Command line: vivado.exe -log halfadd.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source halfadd.tcl -notrace
+# Log file: C:/Users/haris/Documents/vivad/halfadder/halfadder.runs/impl_1/halfadd.vdi
+# Journal file: C:/Users/haris/Documents/vivad/halfadder/halfadder.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source halfadd.tcl -notrace

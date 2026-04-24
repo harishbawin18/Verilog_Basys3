@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xa7a15tcpg236-2I" LaunchTime="1767711807">
+  <File Type="PWROPT-DCP" Name="halfadd_pwropt.dcp"/>
+  <File Type="ROUTE-PWR" Name="halfadd_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="halfadd.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="halfadd_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="halfadd_reports.tcl"/>
+  <File Type="BG-DRC" Name="halfadd.drc"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="halfadd_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="halfadd_timing_summary_init.rpt"/>
+  <File Type="OPT-HWDEF" Name="halfadd.hwdef"/>
+  <File Type="OPT-DCP" Name="halfadd_opt.dcp"/>
+  <File Type="OPT-DRC" Name="halfadd_drc_opted.rpt"/>
+  <File Type="OPT-TIMING" Name="halfadd_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DRC" Name="halfadd_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="halfadd_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="halfadd_placed.dcp"/>
+  <File Type="PLACE-IO" Name="halfadd_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="halfadd_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="halfadd_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="halfadd_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="halfadd_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="halfadd_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="halfadd_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="halfadd_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="halfadd_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="halfadd_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="halfadd_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="halfadd_drc_physopted.rpt"/>
+  <File Type="BG-BIT" Name="halfadd.bit"/>
+  <File Type="PHYSOPT-TIMING" Name="halfadd_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="halfadd_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="halfadd_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="halfadd_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="halfadd_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="halfadd_drc_routed.pb"/>
+  <File Type="BITSTR-MSK" Name="halfadd.msk"/>
+  <File Type="ROUTE-DRC-RPX" Name="halfadd_drc_routed.rpx"/>
+  <File Type="BG-BGN" Name="halfadd.bgn"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="halfadd_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-RBT" Name="halfadd.rbt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="halfadd_methodology_drc_routed.rpx"/>
+  <File Type="BG-BIN" Name="halfadd.bin"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="halfadd_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="halfadd_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="halfadd_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="halfadd_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="halfadd_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="halfadd_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="halfadd_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="halfadd_incremental_reuse_routed.rpt"/>
+  <File Type="RDI-RDI" Name="halfadd.vdi"/>
+  <File Type="ROUTE-CLK" Name="halfadd_clock_utilization_routed.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="halfadd_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="halfadd_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="halfadd_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="halfadd_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="halfadd_timing_summary_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="halfadd.nky"/>
+  <File Type="BITSTR-BMM" Name="halfadd_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="halfadd.mmi"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="halfadd.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="halfadd.sysdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/halfadd.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="halfadd"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2017">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

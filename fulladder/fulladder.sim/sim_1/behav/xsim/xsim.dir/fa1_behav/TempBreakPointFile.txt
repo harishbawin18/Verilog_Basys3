@@ -1,0 +1,2 @@
+Breakpoint File Version 1.0
+28 true C:/Users/haris/Documents/vivad/fulladder/fulladder.srcs/sources_1/new/fa1.v

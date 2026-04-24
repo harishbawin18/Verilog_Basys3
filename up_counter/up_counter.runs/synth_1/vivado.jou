@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Fri Feb 13 09:34:31 2026
+# Process ID: 17884
+# Current directory: C:/Users/haris/Documents/vivad/up_counter/up_counter.runs/synth_1
+# Command line: vivado.exe -log up_counter.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source up_counter.tcl
+# Log file: C:/Users/haris/Documents/vivad/up_counter/up_counter.runs/synth_1/up_counter.vds
+# Journal file: C:/Users/haris/Documents/vivad/up_counter/up_counter.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source up_counter.tcl -notrace

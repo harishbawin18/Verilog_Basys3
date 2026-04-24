@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Wed Apr  1 11:52:40 2026
+# Process ID: 12900
+# Current directory: C:/Users/haris/Documents/vivad/bin_grey/bin_grey.runs/synth_1
+# Command line: vivado.exe -log bin_g.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bin_g.tcl
+# Log file: C:/Users/haris/Documents/vivad/bin_grey/bin_grey.runs/synth_1/bin_g.vds
+# Journal file: C:/Users/haris/Documents/vivad/bin_grey/bin_grey.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source bin_g.tcl -notrace

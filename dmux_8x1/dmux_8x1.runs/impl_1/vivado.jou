@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue Jan  6 21:55:37 2026
+# Process ID: 21240
+# Current directory: C:/Users/haris/Documents/vivad/dmux_8x1/dmux_8x1.runs/impl_1
+# Command line: vivado.exe -log demux_8.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source demux_8.tcl -notrace
+# Log file: C:/Users/haris/Documents/vivad/dmux_8x1/dmux_8x1.runs/impl_1/demux_8.vdi
+# Journal file: C:/Users/haris/Documents/vivad/dmux_8x1/dmux_8x1.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source demux_8.tcl -notrace

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Fri Feb 13 10:05:17 2026
+# Process ID: 5792
+# Current directory: C:/Users/haris/Documents/vivad/up/up.runs/impl_1
+# Command line: vivado.exe -log up.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source up.tcl -notrace
+# Log file: C:/Users/haris/Documents/vivad/up/up.runs/impl_1/up.vdi
+# Journal file: C:/Users/haris/Documents/vivad/up/up.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source up.tcl -notrace
